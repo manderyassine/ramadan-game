@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: ramadan-puzzle-challenge
+    runtime: node
+    plan: free
+    buildCommand: npm ci --prefix client --include=dev && npm ci --prefix server --omit=dev && npm --prefix client run build
+    startCommand: npm --prefix server start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: AUTH_TOKEN_SECRET
+        generateValue: true

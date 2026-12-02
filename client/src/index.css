@@ -1,0 +1,74 @@
+:root {
+  direction: rtl;
+  font-family: Tahoma, Arial, sans-serif;
+  color: #25243c;
+  background: #f7f5f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  direction: rtl;
+  background:
+    radial-gradient(circle at 8% 18%, rgba(190, 139, 43, 0.72) 1.5px, transparent 3px),
+    radial-gradient(circle at 15% 34%, rgba(91, 75, 145, 0.48) 1.5px, transparent 3px),
+    radial-gradient(circle at 91% 29%, rgba(190, 139, 43, 0.66) 1.5px, transparent 3px),
+    radial-gradient(circle at 84% 61%, rgba(91, 75, 145, 0.42) 1.5px, transparent 3px),
+    radial-gradient(ellipse at 82% 7%, rgba(244, 211, 131, 0.48), transparent 28rem),
+    radial-gradient(ellipse at 12% 35%, rgba(112, 96, 158, 0.22), transparent 32rem),
+    linear-gradient(180deg, #fff8e7 0%, #f7f2fc 56%, #eee9f6 100%);
+  background-attachment: fixed;
+}
+
+body::before,
+body::after {
+  position: fixed;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+body::before {
+  content: "☾";
+  bottom: 12px;
+  left: clamp(18px, 7vw, 100px);
+  color: rgba(157, 116, 35, 0.48);
+  font-size: clamp(56px, 8vw, 94px);
+  line-height: 1;
+}
+
+body::after {
+  content: "✦   ✧\A    ✦";
+  right: clamp(18px, 8vw, 112px);
+  bottom: 20px;
+  color: rgba(83, 70, 137, 0.48);
+  font-size: 27px;
+  line-height: 1.8;
+  white-space: pre;
+}
+
+button {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #e8a94b;
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #fff;
+  background: #6558a6;
+}
