@@ -896,6 +896,45 @@
   font-weight: 700;
 }
 
+.share-game {
+  width: fit-content;
+  margin: 22px auto 0;
+  padding: 16px 22px;
+  border: 1px solid #e8e2d6;
+  border-radius: 16px;
+  background: rgba(255, 254, 250, 0.88);
+  box-shadow: 0 6px 20px rgba(48, 45, 73, 0.06);
+}
+
+.share-game h2 {
+  margin: 0;
+  color: #51467d;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.share-game p {
+  margin: 5px 0 12px;
+  color: #777382;
+  font-size: 12px;
+}
+
+.share-game-link {
+  display: inline-block;
+  padding: 7px;
+  border: 1px solid #ece8df;
+  border-radius: 12px;
+  background: #fff;
+  line-height: 0;
+}
+
+.share-game-link img {
+  display: block;
+  width: min(180px, 55vw);
+  height: auto;
+  border-radius: 5px;
+}
+
 .site-footer span {
   margin: 0 7px;
   color: #aa914e;

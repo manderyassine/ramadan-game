@@ -216,6 +216,26 @@ function App() {
       <footer className="site-footer">
         <span aria-hidden="true">☾</span> مغامرة للصغار الفضوليين والأذكياء <span aria-hidden="true">✦</span>
         <small className="creator-credit">Made by Nour Dridi</small>
+        <section className="share-game" aria-labelledby="share-game-heading">
+          <h2 id="share-game-heading">شارك اللعبة عبر رمز QR</h2>
+          <p>امسح الرمز بهاتفك لفتح اللعبة</p>
+          <a
+            aria-label="افتح تحدّي ألغاز رمضان"
+            className="share-game-link"
+            href="https://ramadan-puzzle-challenge.onrender.com/"
+            rel="noreferrer"
+            target="_blank"
+          >
+            <img
+              alt="رمز QR لفتح تحدّي ألغاز رمضان"
+              decoding="async"
+              height="768"
+              loading="lazy"
+              src="/img/share-game-qr.png"
+              width="768"
+            />
+          </a>
+        </section>
       </footer>
     </div>
   );
